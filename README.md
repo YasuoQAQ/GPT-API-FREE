@@ -1,3 +1,5 @@
+
+
 好的，我来帮你把这段信息转换成Markdown格式：
 
 # 一、Plus/Team账号直接用
@@ -31,7 +33,7 @@
 github/tg登录，注册不知道送多少刀(以前是5刀现在改了)，邀请各得1刀！！（签到获取更多额度，每天大概0.5-1刀）。笔者使用体验非常非常非常好，极速！
 
 ## 2. [.Goin](https://goingpt.cn/register?aff=P5RW) (goingpt.cn)
-用邀请连接注册送1.5刀，不点送1刀，QQ注册。我的邀请链接：https://goingpt.cn/register?aff=P5RW
+用邀请链接注册送1.5刀，不点送1刀，QQ注册。我的邀请链接：https://goingpt.cn/register?aff=P5RW
 额度有效期：2024年4月。支持的模型很杂，应该是二转各种站。
 
 ## 3. [Oupo API](https://oupo.top/register?aff=cJmd)
